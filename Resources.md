@@ -18,6 +18,7 @@ This page documents the list of resources being referred to in this research.
 
 | Title | Relevance to this project
 | --- | ---
+| [Tensorflow Neuroevolution](https://github.com/PaulPauls/Tensorflow-Neuroevolution) | Implementing neuroevolution within the TF framework
 
 ## Books/Courses/Blogs
 
