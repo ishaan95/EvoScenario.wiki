@@ -12,6 +12,7 @@ This page documents the list of resources being referred to in this research.
 |6.| [Survey of search based procedural content generation](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.220.9554&rep=rep1&type=pdf) | Survey of evolutionary algorithms being used in games
 |7.| [Neural Turtle graphics](https://openaccess.thecvf.com/content_ICCV_2019/papers/Chu_Neural_Turtle_Graphics_for_Modeling_City_Road_Layouts_ICCV_2019_paper.pdf) | Using a generative model for roads layouts
 |8.| [Neuroevolution of GANs](https://arxiv.org/pdf/1912.06172.pdf) | Self-explanatory
+|9.| [Compositional Pattern producing networks](https://eplex.cs.ucf.edu/papers/stanley_gpem07.pdf) | The original paper (read first)
 
 ## Project repositories
 
