@@ -14,6 +14,7 @@ This page documents the list of resources being referred to in this research.
 |8.| [Neuroevolution of GANs](https://arxiv.org/pdf/1912.06172.pdf) | Self-explanatory
 |9.| [Compositional Pattern producing networks](https://eplex.cs.ucf.edu/papers/stanley_gpem07.pdf) | The original paper (read first)
 |10.| [Co-evolutionary principles](https://link.springer.com/referenceworkentry/10.1007%2F978-3-540-92910-9_31) | Concept of co-evolution
+|11.| [Petalz: Search-based Procedural Content Generation for the Casual Gamer](https://pure.itu.dk/ws/files/81822138/risi_ieeetciaig15.pdf) | Generating flower patterns with CPPNs design.
 
 ## Project repositories
 
