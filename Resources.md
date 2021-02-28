@@ -12,9 +12,8 @@ This page documents the list of resources being referred to in this research.
 |6.| [Survey of search based procedural content generation](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.220.9554&rep=rep1&type=pdf) | Survey of evolutionary algorithms being used in games
 |7.| [Neural Turtle graphics](https://openaccess.thecvf.com/content_ICCV_2019/papers/Chu_Neural_Turtle_Graphics_for_Modeling_City_Road_Layouts_ICCV_2019_paper.pdf) | Using a generative model for roads layouts
 |8.| [Neuroevolution of GANs](https://arxiv.org/pdf/1912.06172.pdf) | Self-explanatory
-|9.| [Compositional Pattern producing networks](https://eplex.cs.ucf.edu/papers/stanley_gpem07.pdf) | The original paper (read first)
-|10.| [Co-evolutionary principles](https://link.springer.com/referenceworkentry/10.1007%2F978-3-540-92910-9_31) | Concept of co-evolution
-|11.| [Petalz: Search-based Procedural Content Generation for the Casual Gamer](https://pure.itu.dk/ws/files/81822138/risi_ieeetciaig15.pdf) | Generating flower patterns with CPPNs design.
+|9.| [Compositional Pattern producing networks](https://eplex.cs.ucf.edu/papers/stanley_gpem07.pdf) | Original concept
+|10.| [Co-evolutionary principles](https://link.springer.com/referenceworkentry/10.1007%2F978-3-540-92910-9_31) | Co-evolution: No fitness functions, two populations evolving. 
 
 ## Project repositories
 
@@ -22,6 +21,7 @@ This page documents the list of resources being referred to in this research.
 | --- | ---
 | [Tensorflow Neuroevolution](https://github.com/PaulPauls/Tensorflow-Neuroevolution) | Implementing neuroevolution within the TF framework
 |[HardMaru CPPN tensorflow implementation](https://github.com/hardmaru/cppn-tensorflow) | Implementing neuroevolution within the TF framework
+|[Distributed Evolutionary Algorithms in Python](https://github.com/DEAP/deap) | Framework for implementing evolutionary algorithms in Python. 
 
 ## Books/Courses/Blogs
 
