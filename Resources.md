@@ -14,7 +14,7 @@ This page documents the list of resources being referred to in this research.
 |8.| [Neuroevolution of GANs](https://arxiv.org/pdf/1912.06172.pdf) | Self-explanatory
 |9.| [Compositional Pattern producing networks](https://eplex.cs.ucf.edu/papers/stanley_gpem07.pdf) | Original concept
 |10.| [Co-evolutionary principles](https://link.springer.com/referenceworkentry/10.1007%2F978-3-540-92910-9_31) | Co-evolution: No fitness functions, two populations evolving.
-|11.| [Open-endedness: The last grand challenge you've never heard of] | Concept of open-ended evolution. 
+|11.| [Open-endedness: The last grand challenge you've never heard of](https://www.oreilly.com/radar/open-endedness-the-last-grand-challenge-youve-never-heard-of/) | Concept of open-ended evolution. 
 
 ## Project repositories
 
