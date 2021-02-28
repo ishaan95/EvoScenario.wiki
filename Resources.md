@@ -13,7 +13,8 @@ This page documents the list of resources being referred to in this research.
 |7.| [Neural Turtle graphics](https://openaccess.thecvf.com/content_ICCV_2019/papers/Chu_Neural_Turtle_Graphics_for_Modeling_City_Road_Layouts_ICCV_2019_paper.pdf) | Using a generative model for roads layouts
 |8.| [Neuroevolution of GANs](https://arxiv.org/pdf/1912.06172.pdf) | Self-explanatory
 |9.| [Compositional Pattern producing networks](https://eplex.cs.ucf.edu/papers/stanley_gpem07.pdf) | Original concept
-|10.| [Co-evolutionary principles](https://link.springer.com/referenceworkentry/10.1007%2F978-3-540-92910-9_31) | Co-evolution: No fitness functions, two populations evolving. 
+|10.| [Co-evolutionary principles](https://link.springer.com/referenceworkentry/10.1007%2F978-3-540-92910-9_31) | Co-evolution: No fitness functions, two populations evolving.
+|11.| [Open-endedness: The last grand challenge you've never heard of] | Concept of open-ended evolution. 
 
 ## Project repositories
 
